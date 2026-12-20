@@ -667,7 +667,8 @@ function allTypeCards() {
 }
 
 function emblem(ex, size) {
-  const b = el('span', 'emblem emblem-' + size + ' emb-' + ex.hue, ex.kanji);
+  const b = el('span', 'emblem emblem-' + size + ' emb-' + ex.hue);
+  b.append(el('span', 'emblem-char', ex.kanji));
   b.setAttribute('aria-hidden', 'true');
   return b;
 }
